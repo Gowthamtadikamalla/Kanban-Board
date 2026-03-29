@@ -1,4 +1,4 @@
-# TaskFlow — Kanban Task Board
+# TaskFlow - Kanban Task Board
 
 A beautiful, production-quality Kanban-style task board built with Next.js, Supabase, and modern web technologies. Features drag-and-drop task management, anonymous guest authentication, and a full suite of advanced features including comments, activity logs, labels, search, and team management.
 
